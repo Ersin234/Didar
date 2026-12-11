@@ -1,0 +1,183 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f8fc;
+    color: #26364a;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 8%;
+    background: white;
+}
+
+nav h2 {
+    color: #2684b8;
+}
+
+nav div {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #34495e;
+}
+
+nav a:hover {
+    color: #2684b8;
+}
+
+.hero {
+    background: linear-gradient(#0005, #0005),
+    url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: white;
+    padding: 130px 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    background: #2695c9;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 25px;
+    text-decoration: none;
+}
+
+#destinations {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+#destinations h2,
+.booking h2 {
+    color: #2684b8;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.cards {
+    display: flex;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    flex: 1;
+    background: white;
+    border-radius: 15px;
+    padding: 12px;
+    box-shadow: 0 4px 15px #00000010;
+}
+
+.card img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h3 {
+    margin: 15px 0;
+}
+
+.card p {
+    color: #777;
+}
+
+.card h4 {
+    color: #2684b8;
+    margin: 15px;
+    font-size: 20px;
+}
+
+.booking {
+    background: #e9f3fa;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.booking form {
+    max-width: 400px;
+    margin: 25px auto;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: left;
+}
+
+.booking label {
+    display: block;
+    margin: 15px 0 8px;
+}
+
+.booking input,
+.booking select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+}
+
+.booking button {
+    width: 100%;
+    padding: 13px;
+    margin-top: 20px;
+    background: #2684b8;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+footer {
+    background: #203c54;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    line-height: 2;
+}
+
+@media (max-width: 650px) {
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav div {
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .cards {
+        flex-direction: column;
+    }
+}
